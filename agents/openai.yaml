@@ -1,0 +1,4 @@
+interface:
+  display_name: "华政学位论文引注格式"
+  short_description: "按华东政法大学学位论文指南生成、转换与核查中英文法律脚注引注"
+  default_prompt: "Use $ecupl-thesis-citation to format and audit my thesis footnote citations."
