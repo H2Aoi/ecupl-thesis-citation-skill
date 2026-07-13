@@ -93,7 +93,7 @@ When one foreign citation is embedded inside a sentence governed by Chinese synt
 - Cite works published in Hong Kong, Macau, or Taiwan in simplified Chinese, not traditional Chinese.
 - Explain citation content in Chinese only.
 - Follow GB/T 15834-2011 for Chinese punctuation. Do not mix Chinese and English punctuation within one citation convention.
-- Use Chinese double book-title marks `《》`, single book-title marks `〈〉`, middle dot `·`, short line `–` rather than the long dash `—`, comma `，`, Chinese quotation marks `“”`, and full-width parentheses `（）` where Chinese typography applies.
+- Use Chinese double book-title marks `《》`, single book-title marks `〈〉`, middle dot `·`, comma `，`, Chinese quotation marks `“”`, and full-width parentheses `（）` where Chinese typography applies. Follow the summary table's distinct dash forms: use `——` where a Chinese title itself contains a dash, the half-width hyphen `-` for page or number ranges, and the em dash `—` inside the cited WTO/GATT dispute titles shown in the table. Do not substitute a visually similar dash.
 - Do not insert a dunhao between consecutive book-title marks or consecutive quotation marks.
 - Do not add a dunhao after the second-level heading marker `（一）`. After a third-level heading marker such as `1.`, use a half-width space rather than a dunhao.
 - Keep punctuation required inside an English quoted title's quotation marks. Put non-title explanatory information in parentheses outside the quotation marks; put the comma after that parenthetical.

@@ -1,227 +1,202 @@
 # 学位论文引注格式模板
 
-Source scope: first-part summary table, guide printed pages 1-12, corresponding to PDF pages 9-20. Templates generalize the table's examples without changing their ordering or punctuation logic.
+本文件是《华东政法大学学位论文引注格式指南》第一部分简表的字段替换索引，控制来源为 PDF 第 9-20 页（指南页码第 1-12 页）。不得把不同模板的字段自由拼接。每次输出前，必须同时打开对应的逐条样例文件核对标点与斜体：
 
-## Contents
+- 中文原始文献、中文次级文献：[chinese-summary-examples.md](chinese-summary-examples.md)
+- 英文原始文献、英文次级文献：[english-summary-examples.md](english-summary-examples.md)
+- 古籍、档案、国际法文献：[special-international-summary-examples.md](special-international-summary-examples.md)
 
-- Chinese primary sources
-- Chinese secondary sources
-- English primary sources
-- English secondary sources
-- Historical and archival sources
-- International-law sources
-- Missing metadata rules
+## 目录
 
-## Chinese primary sources
+- 使用方法
+- 中文原始文献
+- 中文次级文献
+- 英文原始文献
+- 英文次级文献
+- 特殊文献
+- 国际法文献
+- 缺失信息
 
-### Laws and normative documents
+## 使用方法
 
-- Law: `《法律名称》第X条。`
-  - `《中华人民共和国宪法》第三十三条。`
-  - Add a version only when needed: `《中华人民共和国公司法》（2005年修订）`.
-- Regulation or rule: `《文件名称》第X条。`
-  - `《全国人民代表大会常务委员会关于〈中华人民共和国刑法〉有关信用卡规定的解释》第二条。`
-- Judicial interpretation: `《解释名称》，法释〔年份〕X号，第X条。`
-  - `《最高人民法院关于适用〈中华人民共和国民法典〉时间效力的若干规定》，法释〔2020〕15号，第二条。`
-- Party meeting resolution: `《决议名称》，通过日期和会议。`
-  - `《中共中央关于全面推进依法治国若干重大问题的决定》，2014年10月23日中国共产党第十八届中央委员会第四次全体会议通过。`
-- Other normative document: `《文件名称》（发布机关等发），文号。`
-  - `《关于依法惩治妨害国（边）境管理违法犯罪的意见》（最高人民法院、最高人民检察院、公安部等发），法发〔2022〕18号。`
-  - If published in an official gazette: `《文件名称》（发布机关发），载《公报名称》年份第X号，第X-X页。`
-- Legislative explanation: `作者：《说明名称》，载《公报名称》年份载次，第X-X页。`
-  - `王晨：《关于〈中华人民共和国民法典（草案）〉的说明》，载《中华人民共和国全国人民代表大会常务委员会公报》2020年特刊，第178-197页。`
+1. 先确定语言、资料大类和简表小类。
+2. 在本文件选择一个模板；再到对应逐条样例文件选择一个结构完全相同的实例。
+3. 只替换事实字段，保留实例的字段顺序、标点、空格、大小写规则、缩写、引号和斜体边界。
+4. 删除不存在的可选字段时，同时删除该字段专属的前置或后置标点；不得留下双逗号、空括号或孤立连接词。
+5. 对照逐条样例逐字符复核。若没有同类样例，按最接近结构类推并明确说明“简表无直接示例”。
 
-### Hong Kong, Macau, and Taiwan legislation
+说明：尖括号中的中文是待替换字段。`[字段]` 表示仅在资料确有该字段时使用。模板内 `*...*` 表示斜体，不是引注中的星号字符。
 
-- Hong Kong Chinese: `《法规名称》（第X章），第X条。`
-- Hong Kong English: `Title (Cap. X) (HKSAR, China), s./rr. X.`
-- Macau Chinese: `《法规名称》（澳门特别行政区第X/年份号法律），第X条。`
-- Macau Portuguese: `Title, Decreto-Lei n.º X/XX/M.`
-- Taiwan: `台湾地区“法规名称”（年份修正），第X条。`
+## 中文原始文献
 
-### Court cases
+### 法律、法规和规范性文件
 
-- Supreme People's Court judgment or ruling: `当事人案名，最高人民法院（年份）最高法……X号民事判决书/裁定书。`
-- Guiding case: `案名，最高人民法院第X号指导性案例。`
-- Gazette case: `案名，载《中华人民共和国最高人民法院公报》年份第X期。`
-- Hong Kong English: `Case Name, [year] court citation, file number, paras. X-X.`
-  - `HKSAR v. Lai Chee Ying (黎智英), [2021] HKCFA 3, FACC 1/2021, paras. 33-38.`
-- Hong Kong Chinese: `香港特别行政区……案，[年份] HKCA X, CACC X/年份, 第X段。`
-- Macau: `澳门特别行政区初级法院第……号案判决书，第X页。`
-- Taiwan judgment: `当事人案，台湾地区“法院名称”年份字第X号民事裁定书。`
-- Taiwan constitutional judgment: `案名，台湾地区“宪法法庭”年份宪判字第X号宪法法庭判决书。`
-- Taiwan judicial interpretation: `案名，台湾地区“司法机关大法官会议”释字第X号（年份）。`
+- 法律或法规条文：`《<名称>》第<中文数字>条。`
+- 草案或版本说明：`《<名称>（草案）》`；`《<名称>》（<年份>年修订/修正）`
+- 立法解释：`《<名称>》第<中文数字>条。`
+- 司法解释：`《<名称>》，<文号>，第<中文数字>条。`
+- 党的会议决议：`《<名称>》，<日期><会议>通过。`
+- 联合发布文件：`《<名称>》（<发布机关>等发），<文号>。`
+- 公报刊载文件：`《<名称>》（<发布机关>发），载《<公报名>》<年份>年第<期号>号，第<起页>-<止页>页。`
+- 立法说明：`<作者>：《<说明名>》，载《<公报名>》<年份>年<刊次>，第<起页>-<止页>页。`
 
-## Chinese secondary sources
+### 港澳台立法
 
-### Books
+- 香港中文法规：`《<名称>》（第<章号>章），第<条号>条。`
+- 香港英文规则：`<Title> (Cap. <chapter>) (HKSAR, China), rr. <range>.`
+- 香港英文条例：`<Title> (Cap. <chapter>) (HKSAR, China), ss. <locator-list>.`
+- 澳门中文法律：`《<名称>》（澳门特别行政区第<编号>号法律[，经第<编号>号法律修改]），第<条号>条。`
+- 澳门葡文法令：`<Title>, Decreto-Lei n.º <number>.`
+- 台湾地区立法：`台湾地区“<名称>”（<年份>年修正），第<中文数字>条。`
 
-- Monograph: `作者：《书名》，出版社年份版，第X页。`
-  - `胡玉鸿：《弱者权利保护基础理论研究》，商务印书馆2021年版。`
-- Author-published work: `作者：《书名》（版本），年份作者自版，第X页。`
-- Translation: `[国别]作者/主编：《书名》（版本），译者译，校者校，出版社年份版，第X页。` Preserve only the contributor roles actually present in the source metadata.
-  - `[德]迪尔克·罗歇尔德斯：《德国债法总论》（第7版），沈小军、沈金海译，沈小军校，中国人民大学出版社2014年版，第28页。`
-- Authored or edited book: `作者编著/作者主编：《书名》，出版社年份版。`
+### 法院案例
 
-### Chapters and papers
+- 最高人民法院裁判：`<案名>，最高人民法院（<年份>）<案号>号<文书种类>。`
+- 指导性案例：`<案名>，最高人民法院第<编号>号指导性案例。`
+- 公报案例：`<案名>，载《中华人民共和国最高人民法院公报》<年份>年第<期号>期。`
+- 香港英文案例：`<Case Name> (<中文姓名>), [<year>] <court citation>, <file number>, paras. <range>.`
+- 香港中文案例：`<案名>，[<year>] <court citation>, <file number>, 第<段号>段。`
+- 澳门案例：`澳门特别行政区<法院>第<案号>号案判决书，第<页码>页。`
+- 台湾地区普通裁判：`<案名>，台湾地区“<法院>”<年份>年<案号>号<文书种类>。`
+- 台湾地区宪法裁判：`<案名>，台湾地区“宪法法庭”<年份>年宪判字第<编号>号宪法法庭判决书。`
+- 台湾地区大法官解释：`<案名>，台湾地区“司法机关大法官会议”释字第<编号>号（<年份>年）。`
 
-- Chapter in edited book: `作者：《篇名》，载主编者主编：《书名》，出版社年份版，第X-X页。`
-- Periodical article: `作者：《篇名》，载《期刊名》年份第X期，第X页。`
-- Collected-volume article: `作者：《篇名》，载主编者主编：《集刊名》第X卷，出版社年份版，第X-X页。`
-- Taiwan journal: `作者：《篇名》，载《期刊名》第X卷第X期（年份年），第X-X页。`
-- Thesis: `作者：《题名》，学校年份硕士/博士学位论文，第X页。`
-  - `韩强：《法律因果关系理论学说史述评》，华东政法大学2007年博士学位论文，第70页。`
+## 中文次级文献
 
-### News and online materials
+### 图书和析出文献
 
-- Newspaper: `作者：《篇名》，载《报纸名》YYYY年M月D日，第X版。`
-- Website: `作者：《篇名》，载网站名称，URL，最后访问日期：YYYY年M月D日。`
-- WeChat official account: `作者：《篇名》，载微信公众号“账号名称”，YYYY年M月D日。`
+- 专著：`<作者>：《<书名>》，<出版社><年份>年版[，第<页码>页]。`
+- 作者自版：`<作者>：《<书名>》（<版本>），<年份>年作者自版，第<页码>页。`
+- 译著：`[<国别>]<作者或主编及角色>：《<书名>》[（<版本>）]，<译者>译[，<校者>校]，<出版社><年份>年版[，第<页码>页]。`
+- 编著：`<作者及编著/主编角色>：《<书名>》，<出版社><年份>年版。`
+- 编著析出：`<作者>：《<篇名>》，载<主编者>主编：《<书名>》，<出版社><年份>年版，第<起页>-<止页>页。`
 
-## English primary sources
+### 论文、报纸和网络资源
 
-Keep case-party names in roman type. Italicize only matter visibly italicized in the guide, such as *Aramco*, *In re*, or *ex parte*. WTO/GATT dispute titles follow the separate italic rule stated below.
+- 期刊论文：`<作者>：《<篇名>》[，<译者>译]，载《<期刊名>》<年份>年第<期号>期[，第<页码>页]。`
+- 集刊论文：`<作者>：《<篇名>》[，<译者>译]，载<主编者>主编：《<集刊名>》第<卷号>卷，<出版社><年份>年版，第<起页>-<止页>页。`
+- 台湾地区期刊：`<作者>：《<篇名>》，载《<期刊名>》第<卷期结构>（<年份>年），第<页码或范围>页。`
+- 学位论文：`<作者>：《<题名>》，<学校><年份>年<硕士/博士>学位论文，第<页码或范围>页。`
+- 报纸：`<作者>：《<篇名>》，载《<报纸名>》<年份>年<月>月<日>日，第<版次>版。`
+- 网络资源：`<作者>：《<篇名>》，载<网站名>，<URL>，最后访问日期：<年份>年<月>月<日>日。`
+- 微信公众号：`<作者或账号>：《<篇名>》，载微信公众号“<账号名>”，<年份>年<月>月<日>日。`
 
-### United States
+## 英文原始文献
 
-- Constitution: `U.S. Const. art. I, § 9, cl. 2.`
-- Federal statute: `Act Title § section, volume U.S.C. § section.`
-  - `Trade Act of 1974 § 301, 19 U.S.C. § 2411.`
-- Public-law form: `Act Title § section, Pub. L. No. X-X, volume Stat. page (year) (codified at ...).`
-- Federal rule: `Federal Rules of Civil Procedure, Rule 12(b)(6).`
-- Codified federal regulation: `Title, 47 C.F.R. § 73.609 (2019).`
-- Federal Register: `Title, 60 Fed. Reg. 50379, 50381 (Sept. 29, 1995) (to be codified at 7 C.F.R. pts. 300, 319).`
+### 美国法
 
-### United Kingdom and Commonwealth legislation
+- 宪法：`U.S. Const. art. <Roman>, § <section>, cl. <clause>.`
+- 编纂制定法：`<Act Title> § <section>, <title> U.S.C. § <section>.`
+- 公法与法典化信息：`<Act Title> § <section>, Pub. L. No. <number>, <volume> Stat. <page> (<year>) (codified at <title> U.S.C. §§ <range>).`
+- 联邦规则：`Federal Rules of Civil Procedure, Rule <rule>(<subdivision>)(<subdivision>).`
+- 联邦法规：`<Title>, <title> C.F.R. § <section> (<year>).`
+- 联邦公报：`<Title>, <volume> Fed. Reg. <first-page>, <pinpoint> (<date>) (to be codified at <title> C.F.R. pts. <parts>).`
 
-- Act: `Act Title Year (jurisdiction), s./ss. section.`
-  - `Companies Act 2006 (UK), ss. 809(1)(a), 993A(3)(a)(iv), 1001-1003.`
-- Schedule: `Act Title Year (UK), sch. X, paras. X-X.`
-- Subordinate legislation: `Instrument Title Year (jurisdiction), reg./para. X.`
+### 英联邦制定法
 
-### Cases
+- 单条：`<Act Title> <year> (<jurisdiction>), s. <section>.`
+- 多条：`<Act Title> <year> (<jurisdiction>), ss. <locator-list>.`
+- 附表：`<Act Title> <year> (<jurisdiction>), sch. <number>, paras. <range>.`
+- 次级立法条款：`<Instrument Title> <year> (<jurisdiction>), reg. <locator>.`
+- 次级立法段落：`<Instrument Title> <year> (<jurisdiction>), para. <locator>.`
 
-- U.S. Supreme Court: `Case Name, volume U.S. first-page, pinpoint (year).`
-- Separate opinion: `Case Name, volume U.S. first-page, pinpoint (year) (Judge, J., dissenting).`
-- Older U.S. Reports: `Case Name, volume U.S. (reporter abbreviation) first-page, pinpoint (year).`
-- Federal appellate: `Case Name, volume F.3d first-page, pinpoint (circuit year).`
-- Federal district: `Case Name, volume F.Supp. 2d first-page, pinpoint (district year).`
-- Unreported: `Case Name, year WL number, at pinpoint (court year).`
-- UK reported-only form: `Case Name, [year] reporter first-page, pinpoint (court).`
-- UK neutral plus reported form: `Case Name, [year] neutral citation, [year] reporter first-page, paras. X, Y.` Use only identifiers actually supplied.
-- UK court parenthetical: append `(Court of Appeal)` or the relevant court when required.
+### 英美案例
 
-## English secondary sources
+- 美国最高法院：`<Case Name>, <volume> U.S. <first-page>[, <pinpoint>] (<year>).`
+- 美国最高法院单独意见：`<Case Name>, <volume> U.S. <first-page>, <pinpoint> (<year>) (<Justice>, J., <opinion>).`
+- 早期美国判例集：`<Case Name>, <volume> U.S. (<reporter>) <first-page>, <pinpoint> (<year>).`
+- 联邦上诉法院：`<Case Name>, <volume> F.3d <first-page>, <pinpoint> (<circuit> <year>).`
+- 联邦地区法院：`<Case Name>, <volume> F.Supp. 2d <first-page>, <pinpoint> (<district> <year>).`
+- 未刊案例：`<Case Name>, <year> WL <number>, at <range> (<court> <year>).`
+- 英联邦报告案例：`<Case Name>, [<year>] <reporter> <page>[, <pinpoint>] (<court>).`
+- 英国中立引证加判例集：`<Case Name>, [<year>] <neutral citation>, [<year>] <reporter> <page>, paras. <locator-list>.`
 
-### Books
+案例当事人名称一律正体。只有逐条样例中实际斜排的 `*Aramco*`、`*In re*`、`*ex parte*` 使用斜体。
 
-- Monograph: `Author, *Title*, volume, edition, Publisher, year, p./pp. X.`
-- Translated book: `Author, *Title*, [edition,] Translator trans., Publisher, year, p. X.`
-- Translated and annotated work: `*Title*, trans. & annotated by Name, Publisher, year.`
-- Authored later edition: `Author, *Title*, vol. X, Nth edition, Editor ed., Publisher, year.`
-- Edited book: `Editor ed./Editors eds., *Title*, edition, Publisher, year.`
-- Chapter: `Author, “Chapter Title,” in Editor ed., *Book Title*, Publisher, year, p./pp. X.`
+## 英文次级文献
 
-### Articles and other works
+### 图书和析出文献
 
-- Journal: `Author, “Article Title,” [Translator trans.,] volume *Journal Title* first-page, pinpoint (year).`
-  - `Inge Van Hulle, “Grotius, Informal Empire and the Conclusion of Unequal Treaties,” 37 *Grotiana* 43, 57-60 (2016).`
-- Journal without a conventional volume: `Author, “Title,” year *Journal Title* first-page, pinpoint.`
-- Note/comment/review: `“Title” (Note/Case Comment), volume *Journal* page (year).`
-- Book review: `Reviewer, “Review Title,” volume *Journal* page (year) (reviewing Author, *Book Title*, Publisher, year).`
-- Dissertation/thesis: `Author, *Title*, PhD Dissertation/Thesis, institution, year, pp. X-X.`
-- Research report: `Author, *Title*, institution, Working/Research Paper No. X, [year,] p./pp. X.`
-- Dictionary or encyclopedia: `[Entry Author,] “Entry,” in Editor ed., *Reference Work*, edition, Publisher, year, p. X.`
-- Online encyclopedia: `[Author,] “Entry” (Reference Work, year), <URL>, accessed on Month D, YYYY.`
-- Newspaper: `[Author,] “Title,” in *Newspaper*, Month D, YYYY, at X.`
-- Website: `[Author/editor,] “Page Title,” <URL>, accessed on Month D, YYYY.`
-- Online paper: `Author, *Title*, issuing institution, series and number, p. X, <URL>, accessed on Month D, YYYY.`
+- 专著：`<Author>, *<Title>*[, vol. <number>][, <edition> edition], <Publisher>, <year>[, p./pp. <locator>].`
+- 译著：`<Author>, *<Title>*[, <edition> edition], <Translator> trans., <Publisher>, <year>[, p. <page>].`
+- 译注本：`*<Title>*, trans. & annotated by <Name>, <Publisher>, <year>.`
+- 编著：`<Editor(s)> ed./eds., *<Title>*, <edition> edition, <Publisher>, <year>.`
+- 后版编辑者：`<Author>, *<Title>*, vol. <number>, <edition> edition, <Editor> ed., <Publisher>, <year>.`
+- 编著析出：`<Author>, “<Chapter Title>,” in <Editor(s)> ed./eds., *<Book Title>*[, <edition> edition], <Publisher>, <year>, p./pp. <locator>.`
 
-## Historical and archival sources
+### 期刊、学位论文和其他文献
 
-### Chinese historical books
+- 期刊论文：`<Author>, “<Article Title>,” [<Translator> trans., ]<volume> *<Journal>* <first-page>[, <pinpoint>] (<year>).`
+- 无常规卷号的期刊：`<Author>, “<Article Title>,” <year> *<Journal>* <first-page>[, <pinpoint>].`
+- 系列或专号说明：放在斜体期刊名后，写作 `(<Series/Issue>)`。
+- Note/Case Comment：`“<Title>” (<Type>), <volume> *<Journal>* <page> (<year>).`
+- 书评：`<Reviewer>, “<Review Title>,” <volume> *<Journal>* <page> (<year>) (reviewing <Author>, *<Book Title>*, <Publisher>, <year>).`
+- 学位论文：`<Author>, *<Title>*, PhD Dissertation/PhD Thesis, <institution>, <year>[, pp. <range>].`
+- 研究报告：`<Author>, *<Title>*, <institution>, Working/Research Paper No. <number>[, <year>], p./pp. <locator>.`
+- 辞书或百科：`[<Entry Author>, ]“<Entry>,” in <Editor> ed., *<Reference Work>*[, vol. <number>], <edition> edition, <Publisher>, <year>, p./pp. <locator>.`
+- 在线百科：`[<Author>, ]“<Entry>” (<Reference Work>, <year>), <URL>, accessed on <Month D, YYYY>.`
+- 报纸：`[<Author>, ]“<Title>,” in *<Newspaper>*, <Month D, YYYY>, at <page>.`
+- 网页：`[<Author/editor>, ]“<Page Title>,” <URL>, accessed on <Month D, YYYY>.`
+- 在线论文：`<Author>, *<Title>*, <issuing institution>, <series and number>, p. <page>, <URL>, accessed on <Month D, YYYY>.`
 
-Retain dynasty, author, title, volume, edition lineage, publisher or facsimile information, fascicle, and leaf/page locator as applicable.
+英文图书、期刊、报纸、辞书、百科、学位论文和研究报告的题名按逐条样例斜体；章节、文章、词条、网页和报纸文章题名正体并使用英文弯引号。
 
-- Basic: `（朝代）作者：《书名》卷X，版本，第Xa-Xb页。`
-- Annotated compilation: `《书名》卷X，（朝代）作者音注，点校者点校，原文纪年，出版社年份版，第X册，第X页。`
-- Reprint or facsimile: `（朝代）作者：《篇名》，载（朝代）编者：《书名》卷X，丛书名，出版社年份影印本，第X册，第X页。`
-- Local gazette: `年代《地方志名》卷X，载出版社：《丛书名》，出版社年份影印本，地区·第X号，第X页。`
+## 特殊文献
 
-### Chinese archives
+### 古籍与中文档案
 
-- Published archive: `《档案题名》（传统纪年，公历日期），载编者编/主编：《档案汇编名》（卷册），出版社年份版，第X页。`
-- Unpublished but catalogued database archive: `《档案题名》（形成信息），见于收藏机构/所属单位“馆藏检索系统名”数据库，档案编号：X。`
-- Reading-room-only archive: `《档案题名》（原日期或形成信息），藏于馆名，档案编号：X。`
+- 古籍：依资料实际保留朝代、作者、篇名或书名、卷次、注疏或点校角色、纪年、版本、丛书、册次和叶码/页码；直接匹配逐条样例，不使用单一通用串。
+- 已出版中文档案：`《<档案题名>》（<传统纪年>，<公历日期>），载<编者及角色>：《<档案汇编名>》（<辑册>），<出版社><年份>年版，第<页码>页。`
+- 数据库档案：`《<档案题名>》（<形成信息>），见于<机构>“<检索系统>”数据库，档案编号：<编号>。`
+- 馆藏档案：`《<档案题名>》（<形成信息>），藏于<馆名>，档案编号：<编号>。`
 
-### English archives
+### 英文档案
 
-- `“Document Title” (date), in archive (location), reference, fol./pp. X.`
-- Legislation: `Title, H.R./S. number, Nth Cong., § X (year).`
-- Archival Senate or congressional document: `“Document Title” (date), S. Doc./H.R. Doc. number, year, p./pp. X.`
-- Translated archival document: `“Document Title” (date), Translator trans., S. Doc./H.R. Doc. number, year, p./pp. X.`
-- Published diplomatic series: `“Document Title” (date), in *Series Title* (defined short title if needed), publisher, year, p. X.`
+- 馆藏档案：`“<Document Title>” (<date>), in [the ]<archive> (<location>), <reference>[, p./pp. <locator>].`
+- 国会法案：`<Title>, H.R./S. <number>, <Nth> Cong., § <section> (<year>).`
+- 参议院或众议院文件：`“<Document Title>” (<date>), S. Doc./H.R. Doc. <number>, <year>, p./pp. <locator>.`
+- 翻译档案：`“<Document Title>” (<date>), <Translator> trans., S. Doc./H.R. Doc. <number>, <year>, p./pp. <locator>.`
+- 已出版外交文书：`“<Document Title>” (<date>), in *<Series Title>* [(hereinafter referred to as “<short title>”)], <publisher>, <year>, p. <page>.`
 
-## International-law sources
+## 国际法文献
 
-### Treaties
+### 条约
 
-- Chinese treaty: `《条约名称》，于YYYY年M月D日通过，YYYY年M月D日生效，条约引证号，第X条。`
-- Alternative official-database form: `《条约名称》，载“数据库名称”，URL，最后访问日期：YYYY年M月D日。` Do not automatically append this to a treaty-series form.
-- Foundational instrument in Chinese: `《联合国宪章》/《国际法院规约》第X条。`
-- English treaty: `Treaty Title, adopted/signed on date, entered into force on date, treaty-series citation, art. X.`
-- Constitution or statute of an international court: `Charter/Statute Title, art. X.`
-- Historical treaty in a compilation: `“Treaty Title,” in Editor ed., *Treaty Series*, vol. X, Publisher, year, pp. X-X.`
+- 中文条约集引证：`《<条约名>》，于<日期>通过，<日期>生效，<条约集或登记号>，第<中文数字>条。`
+- 中文官方数据库：`《<条约名>》，载“<数据库名>”，<URL>，最后访问日期：<日期>。`
+- 英文条约：`<Treaty Title>, adopted/signed on <date>[, entered into force on <date>], <series citation>[, art. <article>].`
+- 历史条约析出：`“<Treaty Title>,” in <Editor> ed., *<Treaty Series>*, vol. <number>, <Publisher>, <year>, pp. <range>.`
+- 期刊刊载条约：`“<Treaty Title>,” <volume> *<Journal>* <first-page> (<year>), art. <locator>.`
 
-### International courts and tribunals
+### 国际法院、国际仲裁和组织文件
 
-- ICJ merits: `Case Name (Party v. Party), Merits, [year] ICJ Rep. first-page, para. X.`
-- ICJ judgment: `Case Name, Judgment, [year] ICJ Rep. first-page, para./p. X.`
-- ICJ order: `Case Name, Order of date, [year] ICJ Rep. first-page, pinpoint.`
-- ICJ advisory opinion: `Case Name, Advisory Opinion, [year] ICJ Rep. first-page, para. X.`
-- PCIJ: `Case Name, Judgment/Advisory Opinion, PCIJ Rep. Series X, No. X, p. X.`
-- ICJ filed document: `Case Name, document description, <URL>, accessed on Month D, YYYY.`
-- ITLOS or other international court: `Case Name, exact decision designation and date, [year] reporter first-page, pinpoint.`
-- ICC/ICTY: `Prosecutor v. Name, [Case No.] case number, Judgment [(Chamber)], date[, para. X].`
-- Arbitration: `Case Name, case number, exact award or decision designation (date), paras. X-X.`
-- Reported arbitral award: `Case Name (Parties, year), UNRIAA, vol. X, pp. X-X.`
+- ICJ 判决：`<Case Name>, <Merits/Judgment>, [<year>] ICJ Rep. <first-page>, para. <paragraph>.`
+- ICJ 命令：`<Case Name>, Order of <day Month year>, [<year>] ICJ Rep. <first-page>[, <pinpoint> (<declaration>)].`
+- ICJ 咨询意见：`<Case Name>, Advisory Opinion, [<year>] ICJ Rep. <first-page>, para. <paragraph>.`
+- PCIJ：`<Case Name>, <Judgment/Advisory Opinion>, PCIJ Rep. Series <series>, No. <number>, p. <page>.`
+- 国际法院网上文书：`<Case Name>, <document description>, <URL>, accessed on <date>.`
+- ICC/ICTY：`Prosecutor v. <Name>, <case number>, <exact decision designation> [(<Chamber>)], <date>[, para. <paragraph>].`
+- 国际仲裁：`<Case Name>, <case number>, <exact award designation> (<date>), paras. <range>.`
+- UNRIAA：`<Case Name> (<parties/year>), UNRIAA, vol. <Roman>, pp. <range>.`
+- 中文组织文件：依逐条样例区分决议、作者报告、年鉴、销售出版物和其他机构文件，不合并字段。
+- 英文 UN 文件：`[<Author>, ]“<Title>,” UN Doc. <number> (<date>).`
+- 英文年鉴：`<Author>, “<Title>,” UN Doc. <number>, in *<Yearbook>*, <year>, vol. <number>, p. <page>.`
+- 其他组织：`“<Title>,” <Organization> Doc. <number> (<date>), p. <page>.`
 
-### International-organization documents
+### GATT/WTO 与欧盟
 
-- UN resolution: `《机构第X（年份）号决议》，联合国文件编号，YYYY年M月D日。`
-- Chinese UN document: `[作者：]《题名》，联合国文件编号 X，YYYY年M月D日。`
-- Chinese UN yearbook form: `《题名》，联合国文件编号 X，载《年鉴名（年份）》（卷/部分），第X页。`
-- UN sales publication: `《题名》，联合国出版物销售编号 X，第X页。`
-- Other organization document in Chinese: `《题名》，机构文件编号 X，YYYY年M月D日，第X页。`
-- English UN document: `[Author,] “Title,” UN Doc. document-number (Month D, YYYY).`
-- Yearbook: `Author, “Title,” UN Doc. number, in *Yearbook Title*, year, vol. X, p. X.`
-- Other international organization: `“Title,” Organization Doc. number (Month D, YYYY), p. X.`
+- GATT/WTO 条约、议定书和工作组报告：直接匹配逐条样例；是否出现 `WTO Doc.` 由所选实例控制。
+- WTO 报告：`Panel/Appellate Body Report, *<Dispute Title>*, WTO Doc. <number(s)>, adopted on <date>, para./paras. <locator>.`
+- GATT 专家组：`Report of the Panel, *<Dispute Title>*, GATT Doc. <number>, BISD <citation>, adopted on <date>, para. <locator>.`
+- GATT/WTO 文件：`“<Title>,” <WTO/GATT> Doc. <number> (<date>)[, p. <page>].`
+- 欧盟立法：`<Treaty/Regulation identification and title>, [<year>] OJ <series/page>[, art. <locator>].`
+- 欧盟文件：区分无引号的 OJ 刊载文件与有引号、带 `COM`/`SWD` 编号的机构文件。
+- 欧盟法院：`Case <number>, <Party> v. <Party>, [<year>] E.C.R. <page>.` 或 `Case <number>, <Party> v. <Party>, <ECLI>, para./paras. <locator> (<date>).`
 
-### GATT and WTO
+WTO/GATT 争端名称斜体；独立条约名、国际法院案名、国际仲裁案名和欧盟案名正体。
 
-- Agreement: `Agreement Title, adopted on date, entered into force on date, treaty-series citation[, WTO Doc. document-number], art. X.`
-- Accession protocol: `Protocol Title, adopted on date, entered into force on date, treaty-series citation, WTO Doc. document-number, pt. X, art. X.`
-- Working-party report: `“Report Title,” WTO Doc. document-number (Month D, YYYY), paras. X-X.`
-- Panel/Appellate Body: `Panel/Appellate Body Report, *Case Title*, WTO Doc. numbers, adopted on date, para./paras. X.`
-- GATT panel: `Report of the Panel, *Case Title*, GATT Doc. number, BISD citation, adopted on date, para. X.`
-- Official document: `“Title,” WTO/GATT Doc. number (Month D, YYYY), p. X.`
+## 缺失信息
 
-### European Union
-
-- Treaty: `Consolidated Version of the Treaty on ..., [year] OJ series/page.`
-- Regulation or directive: `Regulation/Directive identification and title, [year] OJ series/page, art. X.`
-- EU institutional document: `“Title,” document number (Month D, YYYY), p. X.`
-- OJ-published institutional document: `Institutional document title, [year] OJ series/page.`
-- EU case: `Case number, Party v. Party, [year] E.C.R. page.`
-- ECLI form: `Case number, Party v. Party, ECLI identifier, para./paras. X (Month D, YYYY).`
-
-## Missing metadata rules
-
-Do not fabricate absent fields. Report only fields that are genuinely required for the selected template, for example:
-
-- Book: author, title, publisher, year or edition, pinpoint page if the proposition is specific.
-- Journal: author, title, journal, year, issue or volume, first page and pinpoint where the style requires them.
-- Case: full case name, court or reporter, year, case number or reporter citation, pinpoint paragraph or page.
-- Statute: official title, version if relevant, article or section.
-- Website: author or issuing body, page title, site, URL, last-access date.
-- Treaty or institutional document: official title, adoption/effective dates where relevant, series or document number, article/paragraph/page.
+- 不得编造作者、译者、编辑者、版本、出版社、年份、案号、文书称谓、卷期、首页、精确页码、条约集号、组织文件号、网址或访问日期。
+- 缺少的字段若在同类逐条样例中属于必要识别信息，先输出可确认部分，再单列缺项；不要用另一类型的字段填补。
+- 用户资料若包含简表未展示的真实字段，只有在后续规则或同构样例明确支持时才加入；否则说明“简表无直接示例”。
