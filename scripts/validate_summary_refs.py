@@ -7,7 +7,7 @@ import re
 import sys
 from pathlib import Path
 
-from lint_citation import lint_english
+from lint_citation import lint_chinese, lint_english
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -115,8 +115,12 @@ EXPECTED_SECTION_COUNTS = {
 
 REQUIRED_FRAGMENTS = (
     "法释〔2020〕15号",
-    "台湾地区“宪法法庭”2023年宪判字第11号",
+    "台湾地区“宪法法院”2023年宪判字第11号宪法法庭判决书",
+    "［德］巴多·法斯本德",
+    "［芬兰］马尔蒂·科斯肯涅米",
     "《债法原理——基本理论：债之发生、契约、无因管理》",
+    "所译〈刑案汇览〉为中心的讨论",
+    "《镜中观法：〈中国评论〉与十九世纪晚期西方视野中的中国法》",
     "U.S.C. §§ 2471-2479",
     "F.Supp. 2d",
     "(*Aramco*)",
@@ -128,6 +132,7 @@ REQUIRED_FRAGMENTS = (
     "Judgement (Trial Chamber)",
     "UNRIAA, vol. XII",
     "*China—Measures Affecting Trading Rights and Distribution Services",
+    "COMP/M.2903—DaimlerChrysler/Deutsche Telekom/JV",
     "ECLI:EU:T: 2023:425",
 )
 
@@ -160,6 +165,52 @@ def section_counts(text: str) -> dict[str, int]:
     return counts
 
 
+def special_english_citations(text: str) -> list[str]:
+    lines: list[str] = []
+    level_two = ""
+    level_three = ""
+    for line in text.splitlines():
+        if line.startswith("## "):
+            level_two = line[3:]
+            level_three = ""
+        elif line.startswith("### "):
+            level_three = line[4:]
+        else:
+            match = re.fullmatch(r"- `(.*)`", line)
+            if not match:
+                continue
+            is_english = (
+                level_two in {"英文档案", "国际法院与国际仲裁", "GATT 与 WTO", "欧盟文献"}
+                or (level_two in {"国际条约", "国际组织文件"} and level_three == "英文")
+            )
+            if is_english:
+                lines.append(match.group(1))
+    return lines
+
+
+def special_chinese_citations(text: str) -> list[str]:
+    lines: list[str] = []
+    level_two = ""
+    level_three = ""
+    for line in text.splitlines():
+        if line.startswith("## "):
+            level_two = line[3:]
+            level_three = ""
+        elif line.startswith("### "):
+            level_three = line[4:]
+        else:
+            match = re.fullmatch(r"- `(.*)`", line)
+            if not match:
+                continue
+            is_chinese = (
+                level_two in {"古籍", "中文档案"}
+                or (level_two in {"国际条约", "国际组织文件"} and level_three == "中文")
+            )
+            if is_chinese:
+                lines.append(match.group(1))
+    return lines
+
+
 def main() -> int:
     errors: list[str] = []
     all_text = ""
@@ -187,11 +238,59 @@ def main() -> int:
         for issue in lint_english(citation):
             errors.append(f"english-summary-examples.md:{number}: {issue}")
 
+    special_path = REFERENCES / "special-international-summary-examples.md"
+    special_english = special_english_citations(special_path.read_text(encoding="utf-8"))
+    if len(special_english) != 52:
+        errors.append(f"special-international-summary-examples.md: expected 52 English citations, found {len(special_english)}")
+    for number, citation in enumerate(special_english, 1):
+        for issue in lint_english(citation):
+            errors.append(f"special-international-summary-examples.md English citation {number}: {issue}")
+
+    chinese_path = REFERENCES / "chinese-summary-examples.md"
+    foreign_in_chinese_table = [
+        citation
+        for citation in citation_lines(chinese_path.read_text(encoding="utf-8"))
+        if citation.startswith(("Probate ", "Legislation ", "Classifica ", "HKSAR "))
+    ]
+    if len(foreign_in_chinese_table) != 4:
+        errors.append(f"expected 4 foreign-language citations in Chinese table, found {len(foreign_in_chinese_table)}")
+    for number, citation in enumerate(foreign_in_chinese_table, 1):
+        for issue in lint_english(citation):
+            errors.append(f"Chinese table foreign-language citation {number}: {issue}")
+
+    chinese_language = [
+        citation
+        for citation in citation_lines(chinese_path.read_text(encoding="utf-8"))
+        if not citation.startswith(("Probate ", "Legislation ", "Classifica ", "HKSAR "))
+    ]
+    chinese_language.extend(special_chinese_citations(special_path.read_text(encoding="utf-8")))
+    if len(chinese_language) != 71:
+        errors.append(f"expected 71 Chinese-language citations, found {len(chinese_language)}")
+    for number, citation in enumerate(chinese_language, 1):
+        for issue in lint_chinese(citation):
+            errors.append(f"Chinese-language citation {number}: {issue}")
+
+    for filename in ("chinese-summary-examples.md", "special-international-summary-examples.md"):
+        path = REFERENCES / filename
+        for number, citation in enumerate(citation_lines(path.read_text(encoding="utf-8")), 1):
+            if re.search(r"\[[^\]\n]{1,12}\](?=[\u3400-\u9fff])", citation):
+                errors.append(f"{filename}:{number}: half-width nationality brackets")
+            if re.search(r"《[^》]*《", citation):
+                errors.append(f"{filename}:{number}: nested double book-title marks")
+
     for fragment in REQUIRED_FRAGMENTS:
         if fragment not in all_text:
             errors.append(f"missing fragile invariant: {fragment}")
 
     template = (REFERENCES / "format-templates.md").read_text(encoding="utf-8")
+    for fragment in (
+        "联合发布文件：`《<名称>》（<发布机关>[等]发），<文号>。` 仅在发布机关未全部列明时使用“等”。",
+        "指导性案例：`<案名>，最高人民法院第<编号>号指导性案例。`",
+        "台湾地区宪法裁判：`<案名>，台湾地区“宪法法院”<年份>年宪判字第<编号>号宪法法庭判决书。`",
+        "译著：`［<国别>］<作者或主编及角色>",
+    ):
+        if fragment not in template:
+            errors.append(f"format-templates.md missing exact template invariant: {fragment}")
     for target in (
         "chinese-summary-examples.md",
         "english-summary-examples.md",
@@ -207,7 +306,8 @@ def main() -> int:
         return 1
 
     print("PASS: 182 canonical citations across all summary-table sections")
-    print("PASS: 55 English primary/secondary citations passed mechanical lint")
+    print("PASS: 71 Chinese-language citations passed mechanical lint")
+    print("PASS: 111 English or other foreign-language citations passed mechanical lint")
     print("PASS: fragile punctuation and italic invariants are present")
     return 0
 

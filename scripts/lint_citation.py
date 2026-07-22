@@ -67,12 +67,16 @@ def lint_english(text: str) -> list[str]:
 
 def lint_chinese(text: str) -> list[str]:
     issues = lint_common(text)
+    if re.search(r"\[[^\]\n]{1,12}\](?=[\u3400-\u9fff])", text):
+        issues.append("half-width nationality brackets found; use full-width Chinese brackets ［］")
     if "–" in text:
         issues.append("en dash found; summary examples use '-' for ranges")
     if re.search(r"(?<!—)—(?!—)", text):
         issues.append("single em dash found in Chinese text; summary titles use '——'")
     if text.count("《") != text.count("》"):
         issues.append("unbalanced Chinese double book-title marks")
+    if re.search(r"《[^》]*《", text):
+        issues.append("nested double book-title marks found; use single book-title marks 〈〉 inside 《》")
     if text.count("〈") != text.count("〉"):
         issues.append("unbalanced Chinese single book-title marks")
     return issues

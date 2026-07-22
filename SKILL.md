@@ -15,9 +15,9 @@ Apply the attached guide's first-part citation table as the controlling source. 
    - Chinese primary or secondary sources: [references/chinese-summary-examples.md](references/chinese-summary-examples.md)
    - English primary or secondary sources: [references/english-summary-examples.md](references/english-summary-examples.md)
    - Historical, archival, international-law, GATT/WTO, or EU sources: [references/special-international-summary-examples.md](references/special-international-summary-examples.md)
-4. Choose one canonical example with the same source subtype. Replace only factual fields; preserve its field order, punctuation, spacing rules, abbreviations, capitalization rules, quotation marks, and italic boundaries.
+4. Choose one canonical example with the same source subtype. Use only the fields present in that template and example; preserve their field order, punctuation, spacing rules, abbreviations, capitalization rules, quotation marks, and italic boundaries.
 5. Read [references/general-rules.md](references/general-rules.md) only when the task concerns source reliability, footnote mechanics, quotations, signals, ordering, language, or another issue the first-part table does not resolve. The first-part table controls any conflict.
-6. Preserve names, titles, dates, identifiers, page or paragraph locators, capitalization, and official document numbers. Never invent missing bibliographic facts.
+6. Preserve the factual value of every field required by the selected template. Treat other supplied facts as background metadata: do not append a publication or issuance date, identifier, locator, or other field that the selected template does not contain. Never invent missing bibliographic facts.
 7. If a required fact is absent, format the confirmed portion and list the missing fields separately. Ask a concise question only when the missing fact blocks a usable citation.
 8. Compare the draft character by character with the selected canonical example before returning it. For English citations, perform the English strict check below.
 9. Return citations without explanatory prose unless the user asks for an audit. For an audit, provide the corrected citation followed by a short reason for each material change.
@@ -31,7 +31,7 @@ For batches or high-risk English citations, run `python3 scripts/lint_citation.p
 - Use simplified Chinese for Chinese-language citations, including sources published in Hong Kong, Macau, or Taiwan.
 - Follow the cited source's language and punctuation for foreign-language citations.
 - Preserve italics required by the templates. In Markdown, mark italic text with `*...*`; in rich documents, apply actual italic styling.
-- Use pinpoint pages, articles, paragraphs, sections, or document identifiers whenever the user's proposition depends on a specific passage.
+- Use pinpoint pages, articles, paragraphs, sections, or document identifiers whenever the user's proposition depends on a specific passage. An isolated citation string does not by itself prove that a pinpoint is required; do not insert a placeholder when the proposition or cited passage is unavailable.
 - End each complete footnote citation with the punctuation appropriate to its language.
 
 ## English strict check
@@ -53,8 +53,8 @@ For batches or high-risk English citations, run `python3 scripts/lint_citation.p
 
 - Verify source type and language.
 - Record the canonical example used for the comparison.
-- Verify author or issuing body, title, version, date, publisher or reporter, issue or volume, locator, URL or document number, and access date where applicable.
-- Verify Chinese book-title marks, Chinese or English quotation marks, italics, commas, parentheses, and final punctuation.
-- Verify dash identity: `——` in Chinese titles, `-` in ranges, and `—` in the WTO/GATT dispute titles shown by the table.
+- Verify every field required by the selected template. Verify a date, access date, publisher, reporter, issue, volume, locator, URL, or document number only when that template contains the corresponding field.
+- Verify Chinese book-title marks, full-width nationality brackets `［］`, Chinese or English quotation marks, italics, commas, parentheses, and final punctuation.
+- Verify dash identity from the matching example: `——` in Chinese titles, `-` in ranges, and `—` in the WTO/GATT dispute titles and the EU document identifier shown by the table.
 - Verify the footnote marker appears after the relevant punctuation and that numbering restarts on each page.
 - Verify every footnote is self-contained and contains no cross-citation shorthand.

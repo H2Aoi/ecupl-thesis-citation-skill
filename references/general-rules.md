@@ -1,6 +1,6 @@
 # 学位论文引注通用规则
 
-Source scope: guide printed pages 13-19, corresponding to PDF pages 21-27. These rules supplement the first-part table; they do not replace its source-specific formats.
+Source scope: guide printed pages 13-19 (PDF pages 21-27), supplemented only where needed by the detailed source-specific rules on printed pages 31, 35, 37, 42, and 77-78. These rules supplement the first-part table; they do not replace its source-specific formats.
 
 ## Contents
 
@@ -8,6 +8,7 @@ Source scope: guide printed pages 13-19, corresponding to PDF pages 21-27. These
 - Footnote mechanics
 - Direct and indirect quotations
 - Citation signals and ordering
+- Pinpoint citations
 - Language and punctuation
 - Cross-citations
 
@@ -84,6 +85,12 @@ When Chinese and foreign citations share one footnote, the final sentence-ending
 
 When one foreign citation is embedded inside a sentence governed by Chinese syntax, end the overall sentence with a Chinese full stop while keeping the foreign citation's internal punctuation in its own convention.
 
+## Pinpoint citations
+
+- Chinese and English academic articles normally use a pinpoint page when the footnote supports specific content or a specific proposition.
+- A literature review, `总体参见`/`See generally`, or another genuine overview citation may omit a pinpoint.
+- When auditing an isolated citation without the proposition or cited passage, do not infer that a pinpoint is missing and do not insert a placeholder. State the conditional rule only if the user asks for an explanation.
+
 ## Language and punctuation
 
 - Write the thesis in simplified Chinese.
@@ -93,7 +100,8 @@ When one foreign citation is embedded inside a sentence governed by Chinese synt
 - Cite works published in Hong Kong, Macau, or Taiwan in simplified Chinese, not traditional Chinese.
 - Explain citation content in Chinese only.
 - Follow GB/T 15834-2011 for Chinese punctuation. Do not mix Chinese and English punctuation within one citation convention.
-- Use Chinese double book-title marks `《》`, single book-title marks `〈〉`, middle dot `·`, comma `，`, Chinese quotation marks `“”`, and full-width parentheses `（）` where Chinese typography applies. Follow the summary table's distinct dash forms: use `——` where a Chinese title itself contains a dash, the half-width hyphen `-` for page or number ranges, and the em dash `—` inside the cited WTO/GATT dispute titles shown in the table. Do not substitute a visually similar dash.
+- Use Chinese double book-title marks `《》`, single book-title marks `〈〉`, middle dot `·`, comma `，`, Chinese quotation marks `“”`, full-width parentheses `（）`, and full-width nationality brackets `［］` where Chinese typography applies.
+- Follow the matching example's distinct dash forms: use `——` where a Chinese title itself contains a dash, the half-width hyphen `-` for page or number ranges, and the em dash `—` inside the cited WTO/GATT dispute titles and the EU document identifier shown in the table. Do not substitute a visually similar dash.
 - Do not insert a dunhao between consecutive book-title marks or consecutive quotation marks.
 - Do not add a dunhao after the second-level heading marker `（一）`. After a third-level heading marker such as `1.`, use a half-width space rather than a dunhao.
 - Keep punctuation required inside an English quoted title's quotation marks. Put non-title explanatory information in parentheses outside the quotation marks; put the comma after that parenthetical.
