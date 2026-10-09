@@ -167,4 +167,3 @@ OJ已刊文件同立法格式，题名不强加引号。机构文件：`“<Docu
 
 `Case <number>, <Case Name>, <Citation>, <pinpoint>.` 1989后C/T/F前缀按法院，早期无前缀，不补前缀。E.C.R.：`[<year>] E.C.R. <series-page>[, <pinpoint-page>]`；I/II/III按所引报告实际系列。
 ECLI：`ECLI:EU:<C/T/F>:<year>:<ordinal>, para./paras. <locator> (<date>).` 报告ECR精准页码；ECLI精准段落，日期置最后括号。ECLI不得把指南个别编号中的空格泛化。官方Curia无法查且未入ECR可用C.M.L.R.、All E.R.、W.L.R.等，依英联邦格式。
-
