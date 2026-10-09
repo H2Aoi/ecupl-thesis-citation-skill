@@ -1,6 +1,6 @@
 # 学位论文引注通用规则
 
-Source scope: guide printed pages 13-19 (PDF pages 21-27), supplemented only where needed by the detailed source-specific rules on printed pages 31, 35, 37, 42, and 77-78. These rules supplement the first-part table; they do not replace its source-specific formats.
+Source scope: Part II, printed pages 13-19 (PDF pages 21-27), with the preface and express exceptions cross-referenced. Read this shared reference together with the relevant Parts III–VIII detailed reference. The quick table is not an exclusive source of fields. The full guide and all further examples are retained in [source-guide.pdf](source-guide.pdf).
 
 ## Contents
 
@@ -29,7 +29,7 @@ Source scope: guide printed pages 13-19 (PDF pages 21-27), supplemented only whe
 - Use Arabic numerals without circles or brackets. Put the superscript marker at the upper right after the punctuation that ends the cited text.
 - Leave one character space between the footnote marker and the citation text.
 - In the source guide, citation markers use Times New Roman, 小五号, superscript by default. Footnote text uses 小五号: Chinese in 宋体, Japanese in Yu Mincho, and English in Times New Roman.
-- Every footnote must contain a complete citation. Do not use cross-citations.
+- Part II §7 requires complete footnotes and no cross-citations. Use this as the default; Part V §10 describes a narrow US-case short-form exception. Read its conditions and [guide-conflicts.md](guide-conflicts.md) before invoking it.
 
 ## Direct and indirect quotations
 
@@ -83,7 +83,7 @@ Order multiple citations by relevance, separated with semicolons:
 
 When Chinese and foreign citations share one footnote, the final sentence-ending mark follows the language of the last citation.
 
-When one foreign citation is embedded inside a sentence governed by Chinese syntax, end the overall sentence with a Chinese full stop while keeping the foreign citation's internal punctuation in its own convention.
+When one foreign citation is embedded inside a sentence governed by Chinese syntax, end the overall sentence with a Chinese full stop while keeping the foreign citation's internal punctuation in its own convention. Preserve an abbreviation’s own period even at the end: `参见U.S. Const. pmbl.。` The Chinese full stop replaces only a sentence-ending mark, not the period in `pmbl.`.
 
 ## Pinpoint citations
 
@@ -95,7 +95,7 @@ When one foreign citation is embedded inside a sentence governed by Chinese synt
 
 - Write the thesis in simplified Chinese.
 - In body text, add the original language for foreign personal or company names, hard-to-understand foreign technical terms, treaties whose Chinese text is not authentic, and works without an established Chinese translation.
-- Italicize terms in languages other than the thesis's first foreign language, except personal names. For example, when the first foreign language is English, italicize inserted German, French, or Latin terms.
+- The guide recommends italicizing terms in languages other than the thesis's first foreign language, except personal names. For example, when the first foreign language is English, italicize inserted German, French, or Latin terms.
 - Cite foreign-language works in the corresponding language and use that language's punctuation.
 - Cite works published in Hong Kong, Macau, or Taiwan in simplified Chinese, not traditional Chinese.
 - Explain citation content in Chinese only.
@@ -108,4 +108,51 @@ When one foreign citation is embedded inside a sentence governed by Chinese synt
 
 ## Cross-citations
 
-Do not use cross-citation shorthand. Because footnote numbering restarts on every page, every footnote must reproduce all citation information needed to identify the source.
+Part II §7 states that, because numbering restarts on every page, all citation information should be reproduced. Default to full footnotes. Part V §10 expressly retains narrowly conditioned US-case short forms; legal/treaty names and some archival collections also have express abbreviation provisions. Preserve and disclose these rules rather than declaring the whole guide uniformly prohibits every kind of abbreviation. General “同上/前引/ibid./supra” remains unsupported. See [guide-conflicts.md](guide-conflicts.md).
+
+## Preface: principles and unprovided forms
+
+- Cite the source of borrowed wording, ideas, data and figures when necessary. Common knowledge may not need a citation, but copying an author’s particular wording still does.
+- Keep circumstances, methods, fields, presentation and numbering consistent. Select information that lets readers locate the source efficiently.
+- The preface allows consulting its cited manuals or constructing consistent footnotes for matters the *whole guide* does not address. Do not silently replace covered formats with GB/T 7714, Bluebook, OSCOLA or Chicago.
+- Japanese citations may adapt the Chinese section; other languages may adapt the English section or the language’s own citation practices. This is an express preface provision, not an English-only rule.
+- The guide defines short quotes as fewer than 100 characters and long quotes as more than 100; it does not expressly classify exactly 100. For exactly 100, record the gap and choose a consistent presentation rather than misquote a threshold as “100 or more.”
+
+## Part II numbered-section anchors
+
+The following anchors map every numbered section to its treatment above and its original pages.
+
+<a id="rule-2-1"></a>
+### 1. 学位论文引用的内容
+
+Source selection and reliability above; printed13/PDF21.
+
+<a id="rule-2-2"></a>
+### 2. 学位论文引用的格式规范
+
+Footnote mechanics above; printed13-14/PDF21-22.
+
+<a id="rule-2-3"></a>
+### 3. 学位论文引文的类型与编排
+
+Direct/indirect quotations above; printed14-16/PDF22-24.
+
+<a id="rule-2-4"></a>
+### 4. 引文引领词及信息编排
+
+Signals and ordering above; printed16-17/PDF24-25.
+
+<a id="rule-2-5"></a>
+### 5. 语言文字使用规范
+
+Language and punctuation above; printed17-18/PDF25-26.
+
+<a id="rule-2-6"></a>
+### 6. 引注标点符号的使用
+
+Punctuation above and source table1; printed18/PDF26.
+
+<a id="rule-2-7"></a>
+### 7. 交叉引注格式
+
+Cross-citations above, with Part V §10 exception retained; printed19/PDF27.
